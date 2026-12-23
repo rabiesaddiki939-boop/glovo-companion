@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Glovo Companion</string>
+    <string name="stats_orders">Talabyat: %1$d</string>
+    <string name="stats_total">Mجmou3: %1$.2f MAD</string>
+    <string name="btn_grant_access"> 3ti l\'access l notifications</string>
+    <string name="btn_clear">Msse7 l\'historique</string>
+    <string name="empty_state">Mazal ma jaw 7ta talab. 7el Glovo Rider w sna t talab jdid.</string>
+</resources>
